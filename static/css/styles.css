@@ -1,0 +1,104 @@
+/* 1. Variables de colores y tamaños */
+:root {
+  --color-primary: #2563eb;   /* Color principal (ej. botones, encabezado) */
+  --color-secondary: #1e40af; /* Color secundario (ej. al pasar el mouse) */
+  --color-bg: #f8fafc;        /* Color de fondo de la página */
+  --color-text: #1e293b;      /* Color de la letra */
+  --radius: 8px;              /* Bordes redondeados */
+  --space: 1rem;              /* Espaciado base */
+}
+
+/* 2. Estilos generales usando tus variables */
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  background-color: var(--color-primary);
+  color: white;
+  padding: var(--space);
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: var(--space);
+}
+
+/* Botones */
+.btn {
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.btn-danger {
+  background-color: #dc2626;
+  color: white;
+}
+
+/* Tablas y formularios básicos */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: left;
+}
+
+input, select {
+  padding: 8px;
+  border-radius: var(--radius);
+  border: 1px solid #cbd5e1;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+/* Mensajes de alerta */
+.messages {
+  list-style: none;
+  padding: 0;
+}
+.success { background-color: #dcfce7; color: #166534; padding: 10px; border-radius: var(--radius); }
+.error { background-color: #fee2e2; color: #991b1b; padding: 10px; border-radius: var(--radius); }
+
+footer {
+  text-align: center;
+  padding: var(--space);
+  margin-top: 40px;
+  border-top: 1px solid #cbd5e1;
+}
+
+/* 3. Diseño Responsive (para celulares) */
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
