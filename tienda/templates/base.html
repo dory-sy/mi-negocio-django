@@ -9,7 +9,7 @@ html
 <body> 
  <header class="site-header"> 
  <nav> 
- <a href="{% url 'home' %}" class="logo">Mi Proyecto</a>  {% if user.is_authenticated %} 
+ <a href="{% url 'home' %}" class="logo">PAPELERIA JHAZZ</a>  {% if user.is_authenticated %} 
  <span>Hola, {{ user.username }}</span>
  <a href="{% url 'logout' %}">Salir</a> 
  {% else %} 
