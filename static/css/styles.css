@@ -101,3 +101,54 @@ footer {
     overflow-x: auto;
   }
 }
+/* Barra completa con logo a la izquierda y menú a la derecha */
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 25px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Estilo del título/logo principal */
+header nav .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+/* Contenedor de la esquina derecha */
+.menu-derecha {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espacio entre cada marco */
+}
+
+/* Marco individual para cada apartado */
+.nav-item {
+  border: 1.5px solid #ffffff; /* Borde blanco */
+  border-radius: 6px;          /* Esquinas redondeadas */
+  padding: 6px 12px;           /* Espacio interno del marco */
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 0.95rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* Efecto al pasar el mouse por encima de cada marco */
+.nav-item:hover {
+  background-color: #ffffff;
+  color: #0284c7;
+}
+
+/* Marco sutil para el nombre de usuario */
+.nav-user {
+  border: 1.5px solid #0284c7;
+  background-color: rgba(255, 255, 255, 0.85);
+  color: #0f172a;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+}
