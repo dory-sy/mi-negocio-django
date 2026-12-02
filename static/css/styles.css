@@ -1,6 +1,7 @@
-/* =========================================
-   ESTILO FORMAL Y CORPORATIVO - PAPELERIA JHAZZ
-   ========================================= */
+/* =========================================================
+   ESTILO FORMAL DE PAPELERÍA - PAPELERIA JHAZZ
+   Paleta: Tinta Azul Profundo, Papel Marfil, Kraft y Borgoña
+   ========================================================= */
 
 * {
   box-sizing: border-box;
@@ -10,19 +11,19 @@
 
 body {
   font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  background-color: #f1f5f9;
-  color: #1e293b;
+  background-color: #f4efe6; /* Tono papel kraft / crema suave */
+  color: #292524;            /* Carbón cálido (como grafito de lápiz) */
   line-height: 1.6;
   display: flex;
   flex-direction: column;
   min-height: 100vh;
 }
 
-/* --- BARRA DE NAVEGACIÓN SUPERIOR --- */
+/* --- BARRA DE NAVEGACIÓN (Tinta Azul Estilográfica) --- */
 header {
-  background-color: #0f172a; /* Azul marino ejecutivo */
-  border-bottom: 3px solid #1d4ed8;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  background-color: #1b365d; /* Azul tinta clásico y formal */
+  border-bottom: 4px solid #b45309; /* Detalle dorado/ocre tipo carpeta */
+  box-shadow: 0 2px 8px rgba(41, 37, 36, 0.18);
 }
 
 header nav {
@@ -36,8 +37,8 @@ header nav {
 header nav .logo {
   font-size: 1.25rem;
   font-weight: 700;
-  letter-spacing: 1px;
-  color: #ffffff;
+  letter-spacing: 1.2px;
+  color: #fffbeb; /* Blanco marfil */
   text-decoration: none;
   text-transform: uppercase;
 }
@@ -48,13 +49,13 @@ header nav .logo {
   gap: 10px;
 }
 
-/* Marcos individuales de cada apartado en el menú */
+/* Marcos individuales del menú superior */
 .nav-item {
-  border: 1px solid #475569;
-  background-color: #1e293b;
-  color: #f8fafc;
+  border: 1.5px solid #93c5fd;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #fffbeb;
   padding: 7px 14px;
-  border-radius: 4px;
+  border-radius: 5px;
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 500;
@@ -62,44 +63,76 @@ header nav .logo {
 }
 
 .nav-item:hover {
-  background-color: #ffffff;
-  color: #0f172a;
-  border-color: #ffffff;
+  background-color: #fffbeb;
+  color: #1b365d;
+  border-color: #fffbeb;
 }
 
 /* Marco del usuario autenticado */
 .nav-user {
-  border: 1px solid #334155;
-  background-color: #020617;
-  color: #93c5fd;
+  border: 1.5px solid #d97706;
+  background-color: #fef3c7;
+  color: #78350f;
   padding: 7px 14px;
-  border-radius: 4px;
+  border-radius: 5px;
   font-size: 0.9rem;
   font-weight: 600;
 }
 
-/* --- MARCO PRINCIPAL DEL CONTENIDO --- */
+/* --- MARCO PRINCIPAL (Hoja de Papel Fino) --- */
 main.container {
   flex: 1;
   width: 92%;
   max-width: 1150px;
   margin: 32px auto;
-  padding: 32px 36px;
-  background-color: #ffffff;
-  border: 1px solid #cbd5e1;
+  padding: 34px 40px;
+  background-color: #fffdf9; /* Blanco hoja bond cálida */
+  border: 1.5px solid #d6cbb8; /* Borde color cartulina */
+  border-top: 5px solid #1b365d; /* Encabezado de ficha/expediente */
   border-radius: 6px;
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+  box-shadow: 0 5px 15px rgba(68, 64, 60, 0.08);
 }
 
 /* Títulos dentro de cada apartado */
-main.container h1,
+main.container h1 {
+  color: #1b365d;
+  font-size: 1.75rem;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e7e0d3;
+}
+
 main.container h2,
 main.container h3 {
-  color: #0f172a;
-  margin-bottom: 18px;
-  padding-bottom: 10px;
-  border-bottom: 2px solid #e2e8f0;
+  color: #7c2d12; /* Terracota / ladrillo formal */
+  margin-top: 22px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed #d6cbb8; /* Línea punteada tipo libreta */
   font-weight: 600;
+}
+
+/* --- LISTAS DE CATEGORÍAS Y PRODUCTOS --- */
+main.container ul {
+  list-style: none;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+main.container ul li {
+  padding: 9px 14px;
+  margin-bottom: 6px;
+  background-color: #faf6ef;
+  border: 1px solid #e7e0d3;
+  border-left: 4px solid #b45309; /* Pestaña separadora color carpeta */
+  border-radius: 4px;
+  color: #292524;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+main.container ul li:hover {
+  background-color: #fef3c7;
+  transform: translateX(3px);
 }
 
 /* --- TABLAS FORMALES (Productos, Categorías, Clientes) --- */
@@ -108,26 +141,27 @@ table {
   border-collapse: collapse;
   margin-top: 20px;
   font-size: 0.95rem;
+  background-color: #ffffff;
 }
 
 table thead {
-  background-color: #0f172a;
-  color: #ffffff;
+  background-color: #1b365d;
+  color: #fffbeb;
 }
 
 table th,
 table td {
   padding: 12px 15px;
   text-align: left;
-  border: 1px solid #cbd5e1;
+  border: 1px solid #d6cbb8;
 }
 
 table tbody tr:nth-child(even) {
-  background-color: #f8fafc;
+  background-color: #faf6ef;
 }
 
 table tbody tr:hover {
-  background-color: #eff6ff;
+  background-color: #fef3c7;
 }
 
 /* --- FORMULARIOS E INPUTS --- */
@@ -139,7 +173,7 @@ form p,
 label {
   display: block;
   font-weight: 600;
-  color: #334155;
+  color: #44403c;
   margin-bottom: 6px;
   font-size: 0.9rem;
 }
@@ -152,22 +186,22 @@ select,
 textarea {
   width: 100%;
   padding: 10px 12px;
-  border: 1px solid #94a3b8;
+  border: 1px solid #bcaaa4;
   border-radius: 4px;
   font-size: 0.95rem;
-  color: #0f172a;
-  background-color: #ffffff;
+  color: #292524;
+  background-color: #fffdf9;
 }
 
 input:focus,
 select:focus,
 textarea:focus {
   outline: none;
-  border-color: #1d4ed8;
-  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+  border-color: #1b365d;
+  box-shadow: 0 0 0 3px rgba(27, 54, 93, 0.15);
 }
 
-/* --- BOTONES EJECUTIVOS --- */
+/* --- BOTONES --- */
 .btn,
 button[type="submit"],
 a.btn {
@@ -177,26 +211,26 @@ a.btn {
   font-weight: 600;
   text-decoration: none;
   border-radius: 4px;
-  border: 1px solid #1d4ed8;
-  background-color: #1d4ed8;
-  color: #ffffff;
+  border: 1px solid #1b365d;
+  background-color: #1b365d;
+  color: #fffbeb;
   cursor: pointer;
   transition: background-color 0.2s ease;
 }
 
 .btn:hover,
 button[type="submit"]:hover {
-  background-color: #1e40af;
+  background-color: #102442;
 }
 
 .btn-danger {
-  background-color: #991b1b;
-  border-color: #7f1d1d;
+  background-color: #9f1239; /* Tinta roja / carmesí formal */
+  border-color: #881337;
   color: #ffffff;
 }
 
 .btn-danger:hover {
-  background-color: #7f1d1d;
+  background-color: #881337;
 }
 
 /* --- MENSAJES DE ALERTA --- */
@@ -208,19 +242,19 @@ button[type="submit"]:hover {
 .message {
   padding: 12px 16px;
   border-radius: 4px;
-  border-left: 4px solid #1d4ed8;
-  background-color: #eff6ff;
-  color: #1e3a8a;
+  border-left: 4px solid #b45309;
+  background-color: #fef3c7;
+  color: #78350f;
   margin-bottom: 10px;
 }
 
-/* --- PIE DE PÁGINA FORMAL --- */
+/* --- PIE DE PÁGINA --- */
 .site-footer {
-  background-color: #0f172a;
-  color: #94a3b8;
+  background-color: #1b365d;
+  color: #e7e0d3;
   text-align: center;
   padding: 16px;
   font-size: 0.85rem;
-  border-top: 1px solid #1e293b;
+  border-top: 3px solid #b45309;
   margin-top: auto;
 }
