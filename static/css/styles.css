@@ -1,172 +1,226 @@
-:root {
-  --color-primary: #000000;   /* Color principal (ej. botones, encabezado) */
-  --color-secondary: #86fff9; /* Color secundario (ej. al pasar el mouse) */
-  --color-bg: #fcfdff;        /* Color de fondo de la página */
-  --color-text: #1e293b;      /* Color de la letra */
-  --radius: 8px;              /* Bordes redondeados */
-  --space: 1rem;              /* Espaciado base */
-}
+/* =========================================
+   ESTILO FORMAL Y CORPORATIVO - PAPELERIA JHAZZ
+   ========================================= */
 
-/* 2. Estilos generales usando tus variables */
-body {
-  background-color: var(--color-bg);
-  color: var(--color-text);
-  font-family: Arial, sans-serif;
+* {
+  box-sizing: border-box;
   margin: 0;
-}
-
-header {
-  background-color: var(--color-primary);
-  color: white;
-  padding: var(--space);
-}
-
-nav a {
-  color: white;
-  margin-right: 15px;
-  text-decoration: none;
-}
-
-.container {
-  max-width: 1000px;
-  margin: 20px auto;
-  padding: var(--space);
-}
-
-/* Botones */
-.btn {
-  padding: 8px 16px;
-  border-radius: var(--radius);
-  text-decoration: none;
-  border: none;
-  cursor: pointer;
-}
-
-.btn-primary {
-  background-color: var(--color-primary);
-  color: white;
-}
-
-.btn-danger {
-  background-color: #dc2626;
-  color: white;
-}
-
-/* Tablas y formularios básicos */
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 15px;
-}
-
-th, td {
-  border: 1px solid #cbd5e1;
-  padding: 10px;
-  text-align: left;
-}
-
-input, select {
-  padding: 8px;
-  border-radius: var(--radius);
-  border: 1px solid #cbd5e1;
-  width: 100%;
-  margin-bottom: 10px;
-}
-
-/* Mensajes de alerta */
-.messages {
-  list-style: none;
   padding: 0;
 }
-.success { background-color: #dcfce7; color: #166534; padding: 10px; border-radius: var(--radius); }
-.error { background-color: #fee2e2; color: #991b1b; padding: 10px; border-radius: var(--radius); }
 
-footer {
-  text-align: center;
-  padding: var(--space);
-  margin-top: 40px;
-  border-top: 1px solid #cbd5e1;
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
-
-@media (max-width: 768px) {
-  nav {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  
-  table {
-    display: block;
-    overflow-x: auto;
-  }
+/* --- BARRA DE NAVEGACIÓN SUPERIOR --- */
+header {
+  background-color: #0f172a; /* Azul marino ejecutivo */
+  border-bottom: 3px solid #1d4ed8;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
-/* Barra completa con logo a la izquierda y menú a la derecha */
+
 header nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 12px 25px;
+  padding: 14px 32px;
   width: 100%;
-  box-sizing: border-box;
 }
 
-/* Estilo del título/logo principal */
 header nav .logo {
-  font-weight: bold;
-  font-size: 1.2rem;
-  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 1px;
   color: #ffffff;
+  text-decoration: none;
+  text-transform: uppercase;
 }
 
-/* Contenedor de la esquina derecha */
 .menu-derecha {
   display: flex;
   align-items: center;
-  gap: 10px; /* Espacio entre cada marco */
+  gap: 10px;
 }
 
-/* Marco individual para cada apartado */
+/* Marcos individuales de cada apartado en el menú */
 .nav-item {
-  border: 1.5px solid #ffffff; /* Borde blanco */
-  border-radius: 6px;          /* Esquinas redondeadas */
-  padding: 6px 12px;           /* Espacio interno del marco */
+  border: 1px solid #475569;
+  background-color: #1e293b;
+  color: #f8fafc;
+  padding: 7px 14px;
+  border-radius: 4px;
   text-decoration: none;
-  color: #ffffff;
-  font-size: 0.95rem;
-  transition: background-color 0.2s, color 0.2s;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
 }
 
-/* Efecto al pasar el mouse por encima de cada marco */
 .nav-item:hover {
   background-color: #ffffff;
-  color: #0284c7;
+  color: #0f172a;
+  border-color: #ffffff;
 }
 
-/* Marco sutil para el nombre de usuario */
+/* Marco del usuario autenticado */
 .nav-user {
-  border: 1.5px solid #0284c7;
-  background-color: rgba(255, 255, 255, 0.85);
-  color: #0f172a;
-  padding: 6px 12px;
-  border-radius: 6px;
+  border: 1px solid #334155;
+  background-color: #020617;
+  color: #93c5fd;
+  padding: 7px 14px;
+  border-radius: 4px;
+  font-size: 0.9rem;
   font-weight: 600;
 }
-/* Fondo suave para toda la página para que resalte el marco blanco */
-body {
-  background-color: #f1f5f9;
-  margin: 0;
-  font-family: sans-serif;
+
+/* --- MARCO PRINCIPAL DEL CONTENIDO --- */
+main.container {
+  flex: 1;
+  width: 92%;
+  max-width: 1150px;
+  margin: 32px auto;
+  padding: 32px 36px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
 }
 
-/* Marco principal para el contenido de cada apartado */
-main.container {
-  max-width: 1100px;           /* Ancho máximo del marco */
-  margin: 30px auto;           /* Centra el marco y deja espacio arriba/abajo */
-  padding: 25px 30px;          /* Espacio interno entre el borde y tu tabla/texto */
-  background-color: #ffffff;   /* Fondo blanco limpio adentro del marco */
-  border: 2px solid #cbd5e1;   /* Borde gris azulado visible */
-  border-radius: 10px;         /* Esquinas redondeadas */
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06); /* Sombra suave para dar relieve */
-  box-sizing: border-box;
+/* Títulos dentro de cada apartado */
+main.container h1,
+main.container h2,
+main.container h3 {
+  color: #0f172a;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #e2e8f0;
+  font-weight: 600;
+}
+
+/* --- TABLAS FORMALES (Productos, Categorías, Clientes) --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 0.95rem;
+}
+
+table thead {
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+table th,
+table td {
+  padding: 12px 15px;
+  text-align: left;
+  border: 1px solid #cbd5e1;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+table tbody tr:hover {
+  background-color: #eff6ff;
+}
+
+/* --- FORMULARIOS E INPUTS --- */
+form p,
+.form-group {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+}
+
+/* --- BOTONES EJECUTIVOS --- */
+.btn,
+button[type="submit"],
+a.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 4px;
+  border: 1px solid #1d4ed8;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover,
+button[type="submit"]:hover {
+  background-color: #1e40af;
+}
+
+.btn-danger {
+  background-color: #991b1b;
+  border-color: #7f1d1d;
+  color: #ffffff;
+}
+
+.btn-danger:hover {
+  background-color: #7f1d1d;
+}
+
+/* --- MENSAJES DE ALERTA --- */
+.messages {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.message {
+  padding: 12px 16px;
+  border-radius: 4px;
+  border-left: 4px solid #1d4ed8;
+  background-color: #eff6ff;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+/* --- PIE DE PÁGINA FORMAL --- */
+.site-footer {
+  background-color: #0f172a;
+  color: #94a3b8;
+  text-align: center;
+  padding: 16px;
+  font-size: 0.85rem;
+  border-top: 1px solid #1e293b;
+  margin-top: auto;
 }
