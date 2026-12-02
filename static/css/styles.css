@@ -1,7 +1,7 @@
 :root {
-  --color-primary: #2563eb;   /* Color principal (ej. botones, encabezado) */
-  --color-secondary: #1e40af; /* Color secundario (ej. al pasar el mouse) */
-  --color-bg: #f8fafc;        /* Color de fondo de la página */
+  --color-primary: #87e3ff;   /* Color principal (ej. botones, encabezado) */
+  --color-secondary: #86fff9; /* Color secundario (ej. al pasar el mouse) */
+  --color-bg: #91c8ff;        /* Color de fondo de la página */
   --color-text: #1e293b;      /* Color de la letra */
   --radius: 8px;              /* Bordes redondeados */
   --space: 1rem;              /* Espaciado base */
