@@ -1,5 +1,5 @@
 /* =========================================================
-   ESTILO FORMAL DE PAPELERÍA - PAPELERIA JHAZZ
+   ESTILO FORMAL DE PAPELERÍA - PAPELERIA JHAZZ (RESPONSIVO)
    Paleta: Tinta Azul Profundo, Papel Marfil, Kraft y Borgoña
    ========================================================= */
 
@@ -21,8 +21,8 @@ body {
 
 /* --- BARRA DE NAVEGACIÓN (Tinta Azul Estilográfica) --- */
 header {
-  background-color: #1b365d; /* Azul tinta clásico y formal */
-  border-bottom: 4px solid #b45309; /* Detalle dorado/ocre tipo carpeta */
+  background-color: #1b365d;
+  border-bottom: 4px solid #b45309;
   box-shadow: 0 2px 8px rgba(41, 37, 36, 0.18);
 }
 
@@ -30,6 +30,8 @@ header nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap; /* Permite que se acomode si falta espacio */
+  gap: 12px;
   padding: 14px 32px;
   width: 100%;
 }
@@ -38,7 +40,7 @@ header nav .logo {
   font-size: 1.25rem;
   font-weight: 700;
   letter-spacing: 1.2px;
-  color: #fffbeb; /* Blanco marfil */
+  color: #fffbeb;
   text-decoration: none;
   text-transform: uppercase;
 }
@@ -46,7 +48,8 @@ header nav .logo {
 .menu-derecha {
   display: flex;
   align-items: center;
-  gap: 10px;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 /* Marcos individuales del menú superior */
@@ -59,6 +62,7 @@ header nav .logo {
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 500;
+  text-align: center;
   transition: all 0.2s ease;
 }
 
@@ -86,11 +90,12 @@ main.container {
   max-width: 1150px;
   margin: 32px auto;
   padding: 34px 40px;
-  background-color: #fffdf9; /* Blanco hoja bond cálida */
-  border: 1.5px solid #d6cbb8; /* Borde color cartulina */
-  border-top: 5px solid #1b365d; /* Encabezado de ficha/expediente */
+  background-color: #fffdf9;
+  border: 1.5px solid #d6cbb8;
+  border-top: 5px solid #1b365d;
   border-radius: 6px;
   box-shadow: 0 5px 15px rgba(68, 64, 60, 0.08);
+  overflow-x: auto; /* Evita que contenido ancho rompa el marco */
 }
 
 /* Títulos dentro de cada apartado */
@@ -104,11 +109,11 @@ main.container h1 {
 
 main.container h2,
 main.container h3 {
-  color: #7c2d12; /* Terracota / ladrillo formal */
+  color: #7c2d12;
   margin-top: 22px;
   margin-bottom: 12px;
   padding-bottom: 6px;
-  border-bottom: 1px dashed #d6cbb8; /* Línea punteada tipo libreta */
+  border-bottom: 1px dashed #d6cbb8;
   font-weight: 600;
 }
 
@@ -120,11 +125,11 @@ main.container ul {
 }
 
 main.container ul li {
-  padding: 9px 14px;
-  margin-bottom: 6px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
   background-color: #faf6ef;
   border: 1px solid #e7e0d3;
-  border-left: 4px solid #b45309; /* Pestaña separadora color carpeta */
+  border-left: 4px solid #b45309;
   border-radius: 4px;
   color: #292524;
   transition: transform 0.15s ease, background-color 0.15s ease;
@@ -188,7 +193,7 @@ textarea {
   padding: 10px 12px;
   border: 1px solid #bcaaa4;
   border-radius: 4px;
-  font-size: 0.95rem;
+  font-size: 1rem; /* Evita zoom automático molesto en iPhone */
   color: #292524;
   background-color: #fffdf9;
 }
@@ -224,7 +229,7 @@ button[type="submit"]:hover {
 }
 
 .btn-danger {
-  background-color: #9f1239; /* Tinta roja / carmesí formal */
+  background-color: #9f1239;
   border-color: #881337;
   color: #ffffff;
 }
@@ -257,4 +262,86 @@ button[type="submit"]:hover {
   font-size: 0.85rem;
   border-top: 3px solid #b45309;
   margin-top: auto;
+}
+
+/* =========================================================
+   ADAPTACIÓN PARA TELÉFONOS Y PANTALLAS PEQUEÑAS
+   ========================================================= */
+@media (max-width: 768px) {
+  header nav {
+    flex-direction: column;
+    align-items: center;
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  header nav .logo {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .menu-derecha {
+    width: 100%;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .nav-item {
+    flex: 1 1 auto; /* Los botones se reparten el ancho de forma pareja */
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+
+  .nav-user {
+    width: 100%;
+    text-align: center;
+    font-size: 0.85rem;
+  }
+
+  .menu-derecha form {
+    width: 100%;
+  }
+
+  .menu-derecha form .btn-danger {
+    width: 100%;
+    margin-left: 0 !important; /* Anula el margin-left en móvil */
+    margin-top: 4px;
+  }
+
+  main.container {
+    width: 95%;
+    margin: 16px auto;
+    padding: 20px 16px;
+  }
+
+  main.container h1 {
+    font-size: 1.4rem;
+  }
+
+  main.container h2,
+  main.container h3 {
+    font-size: 1.15rem;
+  }
+
+  /* Tablas deslizables en celular */
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    font-size: 0.88rem;
+  }
+
+  table th,
+  table td {
+    padding: 9px 10px;
+  }
+
+  /* Botones dentro del contenido más cómodos para tocar con el dedo */
+  main.container .btn,
+  main.container button[type="submit"] {
+    width: 100%;
+    text-align: center;
+    padding: 11px;
+    margin-bottom: 6px;
+  }
 }
