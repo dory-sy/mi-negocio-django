@@ -1,5 +1,5 @@
 :root {
-  --color-primary: #87e3ff;   /* Color principal (ej. botones, encabezado) */
+  --color-primary: #000000;   /* Color principal (ej. botones, encabezado) */
   --color-secondary: #86fff9; /* Color secundario (ej. al pasar el mouse) */
   --color-bg: #fcfdff;        /* Color de fondo de la página */
   --color-text: #1e293b;      /* Color de la letra */
@@ -151,4 +151,22 @@ header nav .logo {
   padding: 6px 12px;
   border-radius: 6px;
   font-weight: 600;
+}
+/* Fondo suave para toda la página para que resalte el marco blanco */
+body {
+  background-color: #f1f5f9;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+/* Marco principal para el contenido de cada apartado */
+main.container {
+  max-width: 1100px;           /* Ancho máximo del marco */
+  margin: 30px auto;           /* Centra el marco y deja espacio arriba/abajo */
+  padding: 25px 30px;          /* Espacio interno entre el borde y tu tabla/texto */
+  background-color: #ffffff;   /* Fondo blanco limpio adentro del marco */
+  border: 2px solid #cbd5e1;   /* Borde gris azulado visible */
+  border-radius: 10px;         /* Esquinas redondeadas */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06); /* Sombra suave para dar relieve */
+  box-sizing: border-box;
 }
